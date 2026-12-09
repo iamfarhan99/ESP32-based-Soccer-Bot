@@ -145,15 +145,6 @@ These are suspected causes only. We have not confirmed which one was responsible
 
 ---
 
-
-## Participation Certificate
-
-<p align="center">
-  <img src="media/certificate.jpg" alt="Participation certificate" width="640">
-</p>
-
----
-
 ## What We Learned
 
 - Bulk capacitors and a separate 5 V supply for the driver logic make the power side much more stable
