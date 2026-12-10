@@ -86,7 +86,7 @@ The power system is protected by a battery fuse and decoupling capacitors, and t
 | **Logic capacitors** | 470 µF and 0.1 µF across ESP32 VIN and GND | Stabilise the 5 V logic supply and filter noise |
 
 <p align="center">
-  <img src="assets/hardware/soccer-bot.jpg" alt="Assembled soccer bot" width="560">
+  <img src="assets/hardware/soccer_robot.jpg" alt="Assembled soccer bot" width="560">
 </p>
 
 ---
@@ -292,7 +292,7 @@ The serial monitor prints all channel values together with the arm, calibration 
 ## Gallery
 
 <p align="center">
-  <img src="assets/media/bot_showcase.gif" alt="Soccer bot showcase" width="640">
+  <img src="assets/hardware/soccer-bot.jpg" alt="Soccer bot showcase" width="640">
 </p>
 
 ---
