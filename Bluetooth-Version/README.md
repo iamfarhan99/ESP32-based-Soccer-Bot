@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/media/bot_demo9.gif" alt="Soccer bot in action" width="720">
+  <img src="../assets/media/bot_demo9.gif" alt="Soccer bot in action" width="720">
 </p>
 
 > Our team-built robot for robot soccer competitions. This repository has the firmware, wiring details and reports from the events we have competed in.
@@ -71,7 +71,7 @@ An **ESP32** receives simple one-letter commands from an Android app over Blueto
 | **Controller** | Android Bluetooth serial app | Drives the robot from a phone |
 
 <p align="center">
-  <img src="assets/hardware/soccer-bot.jpg" alt="Assembled soccer bot" width="560">
+  <img src="../assets/hardware/soccer-bot.jpg" alt="Assembled soccer bot" width="560">
 </p>
 
 ---
@@ -79,13 +79,13 @@ An **ESP32** receives simple one-letter commands from an Android app over Blueto
 ## System Architecture
 
 <p align="center">
-  <img src="assets/diagrams/system_architecture.png" alt="System architecture diagram" width="800">
+  <img src="../assets/diagrams/system_architecture.png" alt="System architecture diagram" width="800">
 </p>
 
 ### Circuit Diagram
 
 <p align="center">
-  <img src="assets/hardware/Circuit_diagram.png" alt="Circuit diagram" width="760">
+  <img src="../assets/hardware/Circuit_diagram.png" alt="Circuit diagram" width="760">
 </p>
 
 ---
@@ -115,7 +115,7 @@ An **ESP32** receives simple one-letter commands from an Android app over Blueto
 The firmware is one Arduino sketch: [`soccer_bot_control.ino`](soccer_bot_control.ino).
 
 <p align="center">
-  <img src="assets/diagrams/firmware_flow.png" alt="Firmware flowchart" width="820">
+  <img src="../assets/diagrams/firmware_flow.png" alt="Firmware flowchart" width="820">
 </p>
 
 ### Movement commands
@@ -162,7 +162,7 @@ The default speed is **180** (level 5).
 
 **Steps**
 
-1. Download [`soccer_bot_control.ino`](soccer_bot_control.ino) and open it in the Arduino IDE.
+1. Download [`soccer_bot_control.ino`](../soccer_bot_control.ino) and open it in the Arduino IDE.
 2. Choose **ESP32 Dev Module** as the board, select your COM port and upload.
 3. Wire the robot as shown in [Wiring and Pin Map](#wiring-and-pin-map) and connect the battery.
 4. On your phone, pair with the Bluetooth device named **`SoccerBot`**, open the controller app and drive.
@@ -174,7 +174,7 @@ The serial monitor (115200 baud) prints every command the robot receives, which 
 ## Gallery
 
 <p align="center">
-  <img src="assets/media/bot_showcase.gif" alt="Soccer bot showcase" width="640">
+  <img src="../assets/media/bot_showcase.gif" alt="Soccer bot showcase" width="640">
 </p>
 
 ---
@@ -185,15 +185,15 @@ Reports from the events this robot has taken part in.
 
 | Event | Organiser | Report |
 |:--|:--|:--|
-| ROBO LEAGUE 2026 | Robotics Club of BRAC University (ROBU) | [Read the report](competitions/ROBO-LEAGUE-2026/README.md) |
-| 6th International Robo Tech Olympiad 2026 | Robo Tech Valley (hosted by Daffodil International University) | [Read the report](competitions/ROBO-TECH-OLYMPIAD-2026/README.md) |
+| ROBO LEAGUE 2026 | Robotics Club of BRAC University (ROBU) | [Read the report](../competitions/ROBO-LEAGUE-2026/README.md) |
+| 6th International Robo Tech Olympiad 2026 | Robo Tech Valley (hosted by Daffodil International University) | [Read the report](../competitions/ROBO-TECH-OLYMPIAD-2026/README.md) |
 
 ---
 
 ## Team
 
 <p align="center">
-  <img src="assets/media/Team%20Work.jpg" alt="Team" width="640">
+  <img src="../assets/media/Team%20Work.jpg" alt="Team" width="640">
 </p>
 
 Designed and built by our robotics team.
