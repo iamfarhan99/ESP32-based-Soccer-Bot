@@ -44,7 +44,7 @@
 
 ## Overview
 
-This is a two-motor, tank-style robot made for robot soccer. In this game, strong pushing power and quick direction changes matter more than top speed.
+This is a four-motor, tank-style robot made for robot soccer. Two motors on each side are wired in parallel to one BTS7960 driver.
 
 A **FlySky FS-i6X** transmitter sends commands over 2.4 GHz to an **FS-iA10B** receiver on the robot. The receiver passes every channel to the **ESP32** on a single **iBUS** wire. The ESP32 mixes the stick positions into PWM signals for two **BTS7960** motor drivers. The motors run directly from an **11.1 V 3S LiPo** battery, and a separate **XL4015** buck converter gives the ESP32 and the receiver a stable 5 V supply.
 
@@ -100,7 +100,7 @@ The power system is protected by a battery fuse and decoupling capacitors, and t
 ### Circuit Diagram
 
 <p align="center">
-  <img src="assets/hardware/Circuit_diagram_flysky.png" alt="Circuit diagram" width="760">
+  <img src="assets/hardware/soccer_robot_diagram.png" alt="Circuit diagram" width="760">
 </p>
 
 ---
