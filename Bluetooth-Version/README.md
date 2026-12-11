@@ -19,6 +19,8 @@
 
 > Our team-built robot for robot soccer competitions. This repository has the firmware, wiring details and reports from the events we have competed in.
 
+> [!NOTE]
+> **This is the earlier Bluetooth-controlled version.** The robot now runs on a FlySky FS-i6X + FS-iA10B (iBUS) RC system with arm/disarm, failsafe and straight-line calibration. See the latest build: **[Main README ➔](../README.md)**
 ---
 
 ## Table of Contents
@@ -112,7 +114,7 @@ An **ESP32** receives simple one-letter commands from an Android app over Blueto
 ---
 ## Firmware
 
-The firmware is one Arduino sketch: [`soccer_bot_control.ino`](soccer_bot_control.ino).
+The firmware is one Arduino sketch: [`soccer_bot_control.ino`](Bluetooth-Version/soccer_bot_control.ino).
 
 <p align="center">
   <img src="../assets/diagrams/firmware_flow.png" alt="Firmware flowchart" width="820">
@@ -162,7 +164,7 @@ The default speed is **180** (level 5).
 
 **Steps**
 
-1. Download [`soccer_bot_control.ino`](../soccer_bot_control.ino) and open it in the Arduino IDE.
+1. Download [`soccer_bot_control.ino`](Bluetooth-Version/soccer_bot_control.ino) and open it in the Arduino IDE.
 2. Choose **ESP32 Dev Module** as the board, select your COM port and upload.
 3. Wire the robot as shown in [Wiring and Pin Map](#wiring-and-pin-map) and connect the battery.
 4. On your phone, pair with the Bluetooth device named **`SoccerBot`**, open the controller app and drive.
