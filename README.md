@@ -20,7 +20,7 @@
 > Our team-built robot for robot soccer competitions. This repository has the firmware, wiring details and reports from the events we have competed in.
 
 > [!NOTE]
-> **Looking for the Bluetooth phone-controlled version?** The earlier build, with its own wiring, app commands and firmware, is documented here: **[Bluetooth Version ➔](bluetooth-version/README.md)**
+> **Looking for the Bluetooth phone-controlled version?** The earlier build, with its own wiring, app commands and firmware, is documented here: **[Bluetooth Version ➔](Bluetooth-Version/README.md)**
 
 ---
 
