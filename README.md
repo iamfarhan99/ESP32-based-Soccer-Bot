@@ -237,7 +237,7 @@ All of these are constants at the top of the sketch.
 | `SPEED_MIN_PWM` | 70 | Top speed with the VRB knob fully down |
 | `MIN_DRIVE_PWM` | 35 | Smallest PWM sent to a motor when it is driven |
 | `MAX_BALANCE_CORRECTION` | 0.12 | Largest left/right trim from calibration |
-| `ACCEL_STEP` / `DECEL_STEP` | 12 / 24 | PWM change per ramp step when speeding up / slowing down |
+| `ACCEL_STEP` / `DECEL_STEP` | 8 / 16 | PWM change per ramp step when speeding up / slowing down |
 | `REVERSAL_PAUSE_MS` | 60 ms | Pause when a motor changes direction |
 | `REVERSE_STEER`, `REVERSE_FORWARD`, `REVERSE_SPIN` | false | Flip a stick direction without rewiring |
 
